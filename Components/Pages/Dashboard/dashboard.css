@@ -1,0 +1,61 @@
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color : #eff6ff;
+}
+
+
+.search-wrapper {
+  position: relative;
+  flex: 1;
+}
+
+.search-input {
+  padding-left: 2.5rem;
+  border-radius: 20px;
+  border: 1px solid #dbeafe;
+}
+
+.search-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+
+.task-board {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 20px;
+}
+
+.task-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 400px;
+  align-items: center;
+  background-color: #ade1f0;
+  border-radius: 12px;
+  border: 1px solid #dbeafe;
+  padding: 16px;
+  min-height: 80vh;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
+}
+
+.task-column h5 {
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.task-card {
+  cursor: pointer;
+  color: white;
+  border-radius: 8px;
+}
+
+
+

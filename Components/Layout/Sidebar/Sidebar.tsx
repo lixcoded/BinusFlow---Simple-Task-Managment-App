@@ -1,6 +1,7 @@
 import {House ,Settings , Menu} from 'lucide-react'
 import { useState } from 'react'
 import { useNavigate , useLocation } from 'react-router-dom';
+import './sidebar.css'
 
 const Sidebar = () => {
   

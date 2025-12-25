@@ -1,0 +1,13 @@
+.sidebar {
+    background: white;
+    border-right: 1px solid #dee2e6;
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+  }
+  .sidebar.expanded {
+    width: 256px;
+  }
+  .sidebar.collapsed {
+    width: 64px;
+  }
